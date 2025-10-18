@@ -1,0 +1,1 @@
+# cato-zabbix-template
